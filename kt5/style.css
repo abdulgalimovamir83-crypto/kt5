@@ -1,0 +1,17 @@
+body 
+{
+    background: rgb(118, 127, 230);
+}
+
+svg 
+{
+    position: absolute;
+    top: 400px;
+    animation: drive 5s forwards;
+}
+
+@keyframes drive 
+{
+    from { left: -200px; }
+    to { left: calc(100% - 250px); }
+}
